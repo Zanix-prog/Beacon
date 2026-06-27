@@ -1,0 +1,10 @@
+[
+  {
+    "action": "admin.bootstrap",
+    "actorId": "3e8a538e-23de-4055-b23a-297316157b06",
+    "actorEmail": "system",
+    "details": "First admin bootstrapped via setup key",
+    "id": "1490babc-500f-4702-95c2-40b4e26a2d8b",
+    "timestamp": "2026-06-24T06:25:27.353Z"
+  }
+]

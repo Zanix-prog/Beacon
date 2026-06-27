@@ -1,0 +1,50 @@
+{
+  "mqnqus18wmps82dvd": {
+    "career_score": 25,
+    "weekly_tasks": 0,
+    "completed_tasks": 0,
+    "learning_streak": 0,
+    "resume_score": 0,
+    "resume_uploaded": false,
+    "interview_readiness": 0,
+    "interviews_completed": 0,
+    "total_interview_score": 0,
+    "roadmap_progress": 100,
+    "roadmap_stages_completed": 4,
+    "skills_identified": 0,
+    "goals_created": 1,
+    "goals_completed": 1,
+    "opportunities_saved": 0,
+    "simulator_explorations": 108,
+    "last_active_date": null
+  },
+  "mqntpabxf3n1svwjc": {
+    "career_score": 0,
+    "weekly_tasks": 0,
+    "completed_tasks": 0,
+    "learning_streak": 0,
+    "resume_score": 0,
+    "resume_uploaded": false,
+    "interview_readiness": 0,
+    "interviews_completed": 0,
+    "total_interview_score": 0,
+    "roadmap_progress": 0,
+    "roadmap_stages_completed": 0,
+    "skills_identified": 0,
+    "goals_created": 0,
+    "goals_completed": 0,
+    "opportunities_saved": 0,
+    "simulator_explorations": 0,
+    "last_active_date": null
+  },
+  "3e8a538e-23de-4055-b23a-297316157b06": {
+    "simulator_explorations": 108,
+    "roadmap_stages_completed": 4,
+    "roadmap_progress": 67,
+    "goals_completed": 2,
+    "resume_uploaded": true,
+    "resume_score": 80,
+    "interviews_completed": 1,
+    "interview_readiness": 15
+  }
+}

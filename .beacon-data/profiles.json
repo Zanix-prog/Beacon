@@ -1,0 +1,12 @@
+{
+  "3e8a538e-23de-4055-b23a-297316157b06": {
+    "id": "3e8a538e-23de-4055-b23a-297316157b06",
+    "email": "arhangamern@gmail.com",
+    "full_name": "arhangamern",
+    "is_admin": true,
+    "admin_role": "superadmin",
+    "admin_added_by": "seed-script",
+    "admin_added_at": "2026-06-24T07:11:55.956Z",
+    "admin_trusted": true
+  }
+}

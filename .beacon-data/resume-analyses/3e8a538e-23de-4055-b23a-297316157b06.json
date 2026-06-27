@@ -1,0 +1,50 @@
+[
+  {
+    "id": "b2501c99-dd94-4e6d-b3ca-88d60a45d07e",
+    "filename": "Resume.png",
+    "original_name": "Resume.png",
+    "analyzed_at": "2026-06-24T06:02:16.459Z",
+    "file_type": "PNG",
+    "ats_score": 40,
+    "provider": "groq",
+    "model": "llama-3.3-70b-versatile",
+    "analysis": {
+      "score": 40,
+      "missingKeywords": [
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision",
+        "Cloud Computing",
+        "Agile Development",
+        "Version Control",
+        "Data Structures",
+        "Algorithms"
+      ],
+      "summary": "STRENGTHS: \nThis candidate demonstrates a strong interest in Artificial Intelligence, Web Development, and modern technologies, with a passion for building creative projects and exploring AI tools. The candidate has also showcased their ability to design futuristic user experiences and has a solid foundation in JavaScript, HTML, and CSS. \n\nGAPS: \nThe candidate lacks formal education and experience in the field, with no clear understanding of software development life cycles, data structures, or algorithms. The candidate's skills in AI are limited to tools and concepts, without a deep understanding of the underlying technologies. \n\nQUICK FIXES (1-7 days): \n- Add a clear and concise career objective statement that highlights the candidate's goals and job aspirations. \n- Remove the 'Hinglish' language from the resume, as it is not a widely recognized language in the industry. \n- Change the formatting of the resume to make it more visually appealing and easy to read. \n- Add relevant keywords from the job description to the resume, especially in the skills section. \n\nMEDIUM-TERM (1-4 weeks): \n- Develop a personal project that showcases the candidate's skills in AI and web development, such as a chatbot or a simple web application. \n- Learn the basics of data structures and algorithms, such as arrays, linked lists, and sorting algorithms. \n- Familiarize yourself with version control systems like Git and learn how to use them effectively. \n\nLONG-TERM (1-6 months): \n- Pursue a certification in AI or web development, such as a Certified AI Developer or a Certified Web Developer. \n- Learn a new programming language, such as Python or Java, to expand your skill set and increase your job prospects. \n\nRESUME TIP: \nUse a standard font throughout the resume, such as Arial or Calibri, to make it easier to read and understand. For example, change 'STUDENT • AI & WEB DEVELOPMENT ENTHUSIAST' to 'Student - AI and Web Development Enthusiast'. \n\nKEYWORD STRATEGY: \nPrioritize adding keywords like 'Machine Learning', 'Deep Learning', and 'Natural Language Processing' to the resume, especially in the skills section, to increase the candidate's visibility in applicant tracking systems.\n"
+    }
+  },
+  {
+    "id": "c9b92d8c-da8a-4f41-8acb-604b57216d93",
+    "filename": "Resume.png",
+    "original_name": "Resume.png",
+    "analyzed_at": "2026-06-24T05:54:32.174Z",
+    "file_type": "PNG",
+    "ats_score": 60,
+    "provider": "groq",
+    "model": "llama-3.3-70b-versatile",
+    "analysis": {
+      "score": 60,
+      "missingKeywords": [
+        "Agile Development",
+        "Cloud Computing",
+        "Data Structures",
+        "Machine Learning",
+        "Database Management",
+        "Cybersecurity",
+        "DevOps"
+      ],
+      "summary": "STRENGTHS: \nThis resume showcases a strong passion for AI, web development, and modern technologies, with a clear enthusiasm for creative projects and innovative ideas.\nGAPS: \nThe resume lacks concrete work experience, specific technical skills, and a clear career direction, which are essential for a professional in the tech industry.\nQUICK FIXES (1-7 days): \n- Develop a personal project that demonstrates technical skills in AI or web development\n- Create a LinkedIn profile to establish a professional online presence\n- Research and list 5-10 key companies in the desired field to explore potential job opportunities\nMEDIUM-TERM (1-4 weeks): \n- Take online courses to learn in-demand skills like machine learning, data structures, or cloud computing\n- Participate in coding challenges or hackathons to improve problem-solving skills and build a network\nLONG-TERM (1-6 months): \n- Pursue a degree in computer science or a related field to gain a solid foundation in programming and software development\n- Build a professional network by attending industry events, conferences, or meetups\nRESUME TIP: \nUse a standard font and formatting throughout the resume to improve readability and visual appeal"
+    }
+  }
+]

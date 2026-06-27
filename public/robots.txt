@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /internal/
+Disallow: /api/
+Disallow: /admin/
+Disallow: /internal/beacon-core/
+
+Sitemap: https://beaconcareer.vercel.app/sitemap.xml

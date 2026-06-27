@@ -1,0 +1,16 @@
+{
+  "3e8a538e-23de-4055-b23a-297316157b06": {
+    "gemini_api_key_encrypted": "921f5aea32dbeaf815de5b23b4be732b:c8057e4d27d8e3285ab01fce7c3246cc:3cc06e736094bd4e3a463b2546be3df1d66e96cf253ec521cba3887305370f9b91115263ba110aaac5192e72769cef35da0677035e",
+    "gemini_key_status": "connected",
+    "gemini_key_connected_at": "2026-06-23T15:58:49.606Z",
+    "provider": "openrouter",
+    "openrouter_api_key_encrypted": "d7cd059b929b7b42a19afec889b33e3c:806184a855bb795a2bb37424fb6efa68:0da16a31bbc5c459064fe842924197063f1f93200f972f747f7ff6bfa44e0593733a6d95cf4f5c986e66164db4d609ef6f05d306076f1905bfdc540e3cfde66ba0495c88ec72ae4c22",
+    "openrouter_key_status": "connected",
+    "openrouter_key_connected_at": "2026-06-23T16:15:38.858Z",
+    "nvidia_api_key_encrypted": "50cf89db0c1e1f19561e152037333fee:f02317952b84195a8959da8e6d1df449:36176297ead9fb03aed35c6d9e04663c566f5ad0f9d9400ba8337f37f42289440cc69dcd6fc59d775d27f7877909cad3de1e9f5d9841ba96235ecf1db019948aacbcce4391a7",
+    "nvidia_key_status": "connected",
+    "nvidia_key_connected_at": "2026-06-23T16:27:24.763Z",
+    "groq_api_key_encrypted": "ea6af803c3aff1f4aff701b47e8364ba:11739c07da82170ac297744156c84bd5:4156adf65b86baffdf920e04007e8563814517634325c543ed0e3e118700216a4a15943ab94e676d9c58715056c03da3dd5ca2577ab95169",
+    "groq_key_status": "disconnected"
+  }
+}

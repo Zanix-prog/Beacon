@@ -1,0 +1,317 @@
+{
+  "mqnqus18wmps82dvd": [
+    {
+      "id": "rm-1782045568611",
+      "title": "Cybersecurity Analyst Path",
+      "career_path": {
+        "title": "Cybersecurity Analyst"
+      },
+      "stages": [
+        {
+          "id": "s1",
+          "title": "Network Security Fundamentals",
+          "description": "Learn Network Security from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 30
+        },
+        {
+          "id": "s2",
+          "title": "Ethical Hacking Fundamentals",
+          "description": "Learn Ethical Hacking from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 30
+        },
+        {
+          "id": "s3",
+          "title": "SIEM Fundamentals",
+          "description": "Learn SIEM from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 30
+        },
+        {
+          "id": "s4",
+          "title": "Risk Assessment Fundamentals",
+          "description": "Learn Risk Assessment from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 30
+        }
+      ],
+      "progress": 100,
+      "status": "active",
+      "estimated_months": 10,
+      "created_at": "2026-06-21T12:39:28.611Z"
+    },
+    {
+      "id": "rm-1782048431407",
+      "title": "Data Scientist Path",
+      "career_path": {
+        "title": "Data Scientist"
+      },
+      "stages": [
+        {
+          "id": "s1",
+          "title": "Python Fundamentals",
+          "description": "Learn Python from basics to job-ready level",
+          "is_completed": false,
+          "estimated_hours": 30
+        },
+        {
+          "id": "s2",
+          "title": "Machine Learning Fundamentals",
+          "description": "Learn Machine Learning from basics to job-ready level",
+          "is_completed": false,
+          "estimated_hours": 30
+        },
+        {
+          "id": "s3",
+          "title": "Statistics Fundamentals",
+          "description": "Learn Statistics from basics to job-ready level",
+          "is_completed": false,
+          "estimated_hours": 30
+        },
+        {
+          "id": "s4",
+          "title": "SQL Fundamentals",
+          "description": "Learn SQL from basics to job-ready level",
+          "is_completed": false,
+          "estimated_hours": 30
+        },
+        {
+          "id": "s5",
+          "title": "Deep Learning Fundamentals",
+          "description": "Learn Deep Learning from basics to job-ready level",
+          "is_completed": false,
+          "estimated_hours": 30
+        }
+      ],
+      "progress": 0,
+      "status": "active",
+      "estimated_months": 12,
+      "created_at": "2026-06-21T13:27:11.407Z"
+    }
+  ],
+  "3e8a538e-23de-4055-b23a-297316157b06": [
+    {
+      "id": "rm-1782059979682",
+      "title": "Full Stack Developer Path",
+      "career_path": {
+        "title": "Full Stack Developer"
+      },
+      "stages": [
+        {
+          "id": "s1",
+          "title": "JavaScript Fundamentals",
+          "description": "Learn JavaScript from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s2",
+          "title": "TypeScript Fundamentals",
+          "description": "Learn TypeScript from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s3",
+          "title": "React Fundamentals",
+          "description": "Learn React from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s4",
+          "title": "Node.js Fundamentals",
+          "description": "Learn Node.js from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s5",
+          "title": "Databases Fundamentals",
+          "description": "Learn Databases from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s6",
+          "title": "HTML/CSS Fundamentals",
+          "description": "Learn HTML/CSS from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s7",
+          "title": "Git Fundamentals",
+          "description": "Learn Git from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        }
+      ],
+      "progress": 100,
+      "status": "completed",
+      "estimated_months": 10,
+      "created_at": "2026-06-21T16:39:39.683Z"
+    },
+    {
+      "id": "rm-1782060878590",
+      "title": "Software Engineer Path",
+      "career_path": {
+        "title": "Software Engineer"
+      },
+      "stages": [
+        {
+          "id": "s1",
+          "title": "JavaScript Fundamentals",
+          "description": "Learn JavaScript from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s2",
+          "title": "TypeScript Fundamentals",
+          "description": "Learn TypeScript from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s3",
+          "title": "React Fundamentals",
+          "description": "Learn React from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s4",
+          "title": "Node.js Fundamentals",
+          "description": "Learn Node.js from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s5",
+          "title": "Git Fundamentals",
+          "description": "Learn Git from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        },
+        {
+          "id": "s6",
+          "title": "Databases Fundamentals",
+          "description": "Learn Databases from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 20
+        }
+      ],
+      "progress": 100,
+      "status": "completed",
+      "estimated_months": 12,
+      "created_at": "2026-06-21T16:54:38.591Z"
+    },
+    {
+      "id": "rm-1782062712053",
+      "title": "Frontend Developer Path",
+      "career_path": {
+        "title": "Frontend Developer"
+      },
+      "stages": [
+        {
+          "id": "s1",
+          "title": "JavaScript Fundamentals",
+          "description": "Learn JavaScript from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 15
+        },
+        {
+          "id": "s2",
+          "title": "TypeScript Fundamentals",
+          "description": "Learn TypeScript from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 15
+        },
+        {
+          "id": "s3",
+          "title": "React Fundamentals",
+          "description": "Learn React from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 15
+        },
+        {
+          "id": "s4",
+          "title": "HTML/CSS Fundamentals",
+          "description": "Learn HTML/CSS from basics to job-ready level",
+          "is_completed": true,
+          "estimated_hours": 15
+        },
+        {
+          "id": "s5",
+          "title": "Git Fundamentals",
+          "description": "Learn Git from basics to job-ready level",
+          "is_completed": false,
+          "estimated_hours": 15
+        },
+        {
+          "id": "s6",
+          "title": "Responsive Design Fundamentals",
+          "description": "Learn Responsive Design from basics to job-ready level",
+          "is_completed": false,
+          "estimated_hours": 15
+        }
+      ],
+      "progress": 67,
+      "status": "active",
+      "estimated_months": 6,
+      "created_at": "2026-06-21T17:25:12.053Z"
+    }
+  ],
+  "9259526f-36f6-4f0b-9455-ffdf4623b2fb": [
+    {
+      "id": "rm-1782289177059",
+      "title": "YouTuber Roadmap",
+      "career_path": {
+        "title": "YouTuber"
+      },
+      "stages": [
+        {
+          "id": "s1",
+          "title": "Foundation: Learn the basics of Video Editing, Storytelling, SEO",
+          "description": "Build a strong foundation in core concepts suitable . Focus on understanding fundamentals before moving to advanced topics. Approximately 18 hours of structured learning.",
+          "is_completed": false,
+          "estimated_hours": 18
+        },
+        {
+          "id": "s2",
+          "title": "Core Skills: Master SEO, Social Media, Communication",
+          "description": "Develop the core skills required for YouTuber. Build practical proficiency through hands-on practice, exercises, and real-world application.",
+          "is_completed": false,
+          "estimated_hours": 27
+        },
+        {
+          "id": "s3",
+          "title": "Projects: Build 3 real-world projects",
+          "description": "Apply skills by building real projects. Start simple and increase complexity. Each project should take approximately 8 hours to complete.",
+          "is_completed": false,
+          "estimated_hours": 23
+        },
+        {
+          "id": "s4",
+          "title": "Portfolio: Create your YouTuber portfolio",
+          "description": "Showcase your best projects on GitHub, create a portfolio website, and document your learning journey. A strong portfolio is the most effective job application asset.",
+          "is_completed": false,
+          "estimated_hours": 14
+        },
+        {
+          "id": "s5",
+          "title": "Career Entry: Get ready for YouTuber positions",
+          "description": "Prepare your resume, practice interviews, and apply for internships or entry-level positions. Target companies aligned with your career goals.",
+          "is_completed": false,
+          "estimated_hours": 9
+        }
+      ],
+      "progress": 0,
+      "status": "active",
+      "estimated_months": 3,
+      "created_at": "2026-06-24T08:19:37.059Z"
+    }
+  ]
+}
